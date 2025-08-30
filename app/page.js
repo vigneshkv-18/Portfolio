@@ -1,3 +1,5 @@
+'use client'
+
 export default function HomePage() {
   return (
     <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif', maxWidth: '1200px', margin: '0 auto' }}>
