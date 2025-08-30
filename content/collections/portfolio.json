@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "slug": "us-tax-portal-stability",
+      "title": "US Tax Filing Portal — Zero Production Issues During Peak Season",
+      "summary": "Risk-based test design and targeted automation improved stability and reduced regressions.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzU2NTM2OTk4fDA&ixlib=rb-4.1.0&q=85",
+      "role": "Webpage Tester / QA Engineer",
+      "industry": "FinTech · Tax",
+      "timeline": "2021–2025"
+    },
+    {
+      "slug": "web-automation-robot-python",
+      "title": "Web Automation Suite — Robot Framework + Python",
+      "summary": "Comprehensive test automation framework with self-healing locators and CI integration.",
+      "image": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85",
+      "role": "Test Automation Engineer",
+      "industry": "Web Applications",
+      "timeline": "2022–2024"
+    }
+  ]
+}

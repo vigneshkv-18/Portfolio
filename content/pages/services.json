@@ -1,0 +1,50 @@
+{
+  "intro": {
+    "title": "QA Services for Web Applications",
+    "summary": "From strategy to execution: functional testing, automation, performance, and release quality.",
+    "image": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "services": [
+    {
+      "id": "manual-functional",
+      "title": "Manual & Functional Testing",
+      "bullets": [
+        "Requirements analysis & risk-based planning",
+        "Test case design (boundary, equivalence, exploratory)",
+        "Cross-browser & device coverage"
+      ],
+      "icon": "TestTube"
+    },
+    {
+      "id": "automation",
+      "title": "Test Automation (Web)",
+      "bullets": [
+        "Robot Framework + Python, Playwright",
+        "Stable locators, data-driven tests, self-healing strategies",
+        "CI integration (GitHub Actions, GitLab CI)"
+      ],
+      "icon": "Bot"
+    },
+    {
+      "id": "performance",
+      "title": "Performance Testing",
+      "bullets": [
+        "JMeter scenarios for critical flows",
+        "Baseline & regression thresholds",
+        "Reports with actionable bottleneck insights"
+      ],
+      "icon": "Gauge"
+    },
+    {
+      "id": "qa-process",
+      "title": "QA Process & Tooling",
+      "bullets": [
+        "Bug lifecycle management in JIRA",
+        "Test reporting dashboards",
+        "Release readiness & sign-off"
+      ],
+      "icon": "Settings"
+    }
+  ],
+  "cta": {"label": "Request a proposal", "href": "/contact"}
+}

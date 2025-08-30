@@ -1,0 +1,32 @@
+{
+  "slug": "web-automation-robot-python",
+  "title": "Web Automation Suite — Robot Framework + Python",
+  "summary": "Comprehensive test automation framework with self-healing locators and CI integration.",
+  "role": "Test Automation Engineer",
+  "industry": "Web Applications",
+  "timeline": "2022–2024",
+  "tools": ["Robot Framework", "Python", "Selenium", "GitHub Actions", "Docker"],
+  "challenges": [
+    "Maintaining test stability across multiple environments",
+    "Reducing false positives in CI pipeline",
+    "Creating reusable test components"
+  ],
+  "actions": [
+    "Built modular test framework with page object patterns",
+    "Implemented smart wait strategies and element healing",
+    "Created comprehensive test data management system",
+    "Set up parallel execution with detailed reporting"
+  ],
+  "outcomes": [
+    "95% test stability achieved across environments",
+    "Test execution time reduced by 60%",
+    "Framework adopted by 3 additional product teams"
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+  ],
+  "seo": {
+    "title": "Robot Framework Test Automation Case Study | Python & CI/CD",
+    "description": "Building scalable test automation with Robot Framework, Python, and continuous integration."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "heading": "Let's talk about your QA needs",
+  "subheading": "Tell me about your product, timelines, and challenges.",
+  "image": "https://images.unsplash.com/photo-1739285388427-d6f85d12a8fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzU2NTM3MDA1fDA&ixlib=rb-4.1.0&q=85",
+  "formFields": [
+    {"name": "name", "label": "Your Name", "type": "text", "required": true},
+    {"name": "email", "label": "Email", "type": "email", "required": true},
+    {"name": "company", "label": "Company", "type": "text"},
+    {"name": "country", "label": "Country/Time zone", "type": "text"},
+    {"name": "message", "label": "What can I help you test?", "type": "textarea", "required": true},
+    {"name": "budget", "label": "Budget Range (optional)", "type": "select", "options": ["< $500", "$500–$2k", "$2k–$5k", "$5k+"]}
+  ],
+  "thankYou": {
+    "headline": "Thanks! I'll reply within 24 hours (business days).",
+    "body": "Meanwhile, see my portfolio and blog for case studies and practical tips."
+  }
+}

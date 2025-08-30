@@ -1,0 +1,25 @@
+{
+  "intro": {
+    "title": "About Vignesh KV — QA Engineer & Automation Specialist",
+    "summary": "QA engineer from Coimbatore with 4 years' experience in web testing and automation. US tax domain projects, Robot Framework + Python, Playwright, JMeter."
+  },
+  "content": {
+    "introText": "I'm **K.V. Vignesh**, a QA engineer based in **Coimbatore, Tamil Nadu**. Over the last four years I've helped product teams ship stable web applications through a mix of thoughtful manual testing and durable automation. I've contributed to high-stakes projects in the **US tax domain**, where compliance, accuracy, and uptime matter most. Tools I use every day include **Robot Framework, Python, Playwright, JMeter, and JIRA**. I've been recognised with **two \"Super Star Awards\"** for delivering quality under pressure.",
+    "skills": [
+      "Turning fuzzy requirements into risk-based, testable scenarios",
+      "Designing locator-stable automation that survives UI changes",
+      "Clear bug reports, fast feedback loops, and data-driven decisions",
+      "Building trust through transparent dashboards and release sign-offs"
+    ],
+    "background": [
+      "QA Engineer at **Span Technology Services** (Sept 2021–Present) — Webpage testing in **US tax** projects; regression automation; JIRA bug lifecycle; peak-season stability work.",
+      "**M.Sc.** & **B.Sc.** in **Electronics & Communication Systems** — Sri Ramakrishna College of Arts & Science."
+    ],
+    "interests": "Gaming (performance and UX lens), gardening, reading tech trends."
+  },
+  "cta": {
+    "text": "Let's align QA to business goals—not just pass/fail.",
+    "label": "Contact me",
+    "href": "/contact"
+  }
+}

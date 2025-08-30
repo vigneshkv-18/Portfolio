@@ -1,0 +1,39 @@
+{
+  "defaults": {
+    "titleTemplate": "%s | Vignesh KV",
+    "siteDescription": "Freelance QA engineer and test automation specialist helping startups and enterprises ship bug-free web apps. Based in India, working globally.",
+    "canonicalBase": "https://www.vigneshkv.dev",
+    "openGraph": {
+      "type": "website",
+      "siteName": "Vignesh KV",
+      "image": "/og/default.jpg"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@vigneshkv"
+    }
+  },
+  "pages": {
+    "/": {
+      "title": "Freelance QA Engineer & Test Automation Specialist (India · Global)",
+      "description": "I help product teams accelerate releases with robust manual & automated testing—Robot Framework, Python, Playwright, JMeter.",
+      "ogImage": "/og/home.jpg"
+    },
+    "/services": {
+      "title": "QA Services: Manual, Automation, Performance, CI/CD Quality Gates",
+      "description": "Test strategy, test case design, web automation, performance testing, bug triage, and release certification for startups and enterprises."
+    },
+    "/about": {
+      "title": "About Vignesh KV — QA Engineer & Automation Specialist",
+      "description": "QA engineer from Coimbatore with 4 years' experience, US tax domain projects, Robot Framework + Python, Playwright, JMeter."
+    },
+    "/portfolio": {
+      "title": "QA Portfolio & Case Studies",
+      "description": "Real examples of web testing, automation, and performance work for regulated and fast-moving products."
+    },
+    "/contact": {
+      "title": "Contact — Book a Free QA Audit",
+      "description": "Share your product goals and timelines. I'll respond within one business day."
+    }
+  }
+}

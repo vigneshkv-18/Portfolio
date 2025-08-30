@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "eyebrow": "QA for fast-moving teams",
+    "headline": "Ship with confidence. Test smarter.",
+    "subheadline": "I design pragmatic test strategies and durable automation that reduce regressions and speed up releases.",
+    "primaryCta": {"label": "Get a free QA audit", "href": "/contact"},
+    "secondaryCta": {"label": "View portfolio", "href": "/portfolio"},
+    "image": "https://images.unsplash.com/photo-1551033406-611cf9a28f67?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "trust": {
+    "badges": [
+      "4+ years in QA",
+      "US Tax domain experience",
+      "Robot Framework + Python",
+      "Playwright & JMeter",
+      "2× Super Star Award"
+    ]
+  },
+  "problemSolution": [
+    {
+      "title": "Bugs slipping into production?",
+      "body": "I apply risk-based test design and lightweight automation on critical paths."
+    },
+    {
+      "title": "Flaky test suites slowing you down?",
+      "body": "I build locator-stable, CI-integrated packs with meaningful reports."
+    },
+    {
+      "title": "Seasonal traffic spikes?",
+      "body": "Performance baselines and thresholds keep you ahead of peak loads."
+    }
+  ],
+  "featuredWork": [
+    {"slug": "us-tax-portal-stability", "title": "US Tax Portal — Stability Across Peak Season"},
+    {"slug": "web-automation-robot-python", "title": "Web Automation Suite — Robot Framework + Python"}
+  ],
+  "ctaBanner": {
+    "heading": "Ready to reduce regressions?",
+    "body": "Book a 20-minute call for a quick QA gap assessment and a simple plan.",
+    "cta": {"label": "Book now", "href": "/contact"}
+  }
+}

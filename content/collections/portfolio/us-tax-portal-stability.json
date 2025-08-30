@@ -1,0 +1,31 @@
+{
+  "slug": "us-tax-portal-stability",
+  "title": "US Tax Filing Portal — Zero Production Issues During Peak Season",
+  "summary": "Risk-based test design and targeted automation improved stability and reduced regressions.",
+  "role": "Webpage Tester / QA Engineer",
+  "industry": "FinTech · Tax",
+  "timeline": "2021–2025",
+  "tools": ["Robot Framework", "Python", "Playwright", "JIRA", "JMeter"],
+  "challenges": [
+    "Frequent regulatory updates; tight filing deadlines",
+    "Legacy UI with brittle selectors; cross-browser differences"
+  ],
+  "actions": [
+    "Designed regression suite prioritizing high-risk flows",
+    "Migrated brittle locators to resilient strategies; added waits & retries",
+    "Automated smoke checks on CI for each PR",
+    "Load-tested payment and filing endpoints pre-peak"
+  ],
+  "outcomes": [
+    "Zero Sev-1 production issues in peak season",
+    "Regression cycle time reduced by ~40%",
+    "Better stakeholder visibility with dashboard reports"
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzU2NTM2OTk4fDA&ixlib=rb-4.1.0&q=85"
+  ],
+  "seo": {
+    "title": "US Tax Filing Portal QA Case Study | Stability at Scale",
+    "description": "How targeted automation and risk-based testing kept a US tax portal stable through peak season."
+  }
+}
