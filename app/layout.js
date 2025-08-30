@@ -19,9 +19,39 @@ export default function RootLayout({ children }) {
   useEffect(() => {
     // Load site configuration
     fetch('/api/content/site.json')
-      .then(res => res.json())
+      .then(res => {
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`)
+        }
+        return res.json()
+      })
       .then(data => setSiteData(data))
-      .catch(err => console.error('Failed to load site data:', err))
+      .catch(err => {
+        console.error('Failed to load site data:', err)
+        // Use fallback data
+        setSiteData({
+          siteName: "Vignesh KV — QA Engineer & Test Automation",
+          brand: {
+            owner: "K.V. Vignesh",
+            tagline: "QA Engineer & Automation Specialist",
+            phone: "+91 98439 91005",
+            email: "vigneshkv18018@gmail.com",
+            location: "Coimbatore, Tamil Nadu, India"
+          },
+          navigation: [
+            {"label": "Home", "href": "/"},
+            {"label": "Services", "href": "/services"},
+            {"label": "Portfolio", "href": "/portfolio"},
+            {"label": "About", "href": "/about"},
+            {"label": "Contact", "href": "/contact"}
+          ],
+          social: [
+            {"platform": "LinkedIn", "url": "https://www.linkedin.com/in/vignesh-kv"},
+            {"platform": "GitHub", "url": "https://github.com/vignesh-kv"}
+          ],
+          copyright: "© 2025 Vignesh KV. All rights reserved."
+        })
+      })
   }, [])
 
   if (!siteData) {
