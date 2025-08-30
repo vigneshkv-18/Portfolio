@@ -1,0 +1,100 @@
+[
+  {
+    "test": "GET /api/content/site.json",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.354327",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/content/pages/home.json",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.411723",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/content/pages/services.json",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.464713",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/content/pages/about.json",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.571838",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/content/pages/contact.json",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.621512",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/portfolio",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.671943",
+    "response_data": null
+  },
+  {
+    "test": "POST /api/contact (valid data)",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.719221",
+    "response_data": null
+  },
+  {
+    "test": "POST /api/contact (missing fields)",
+    "success": false,
+    "message": "Should have returned 400, got 502",
+    "timestamp": "2025-08-30T07:08:33.785588",
+    "response_data": null
+  },
+  {
+    "test": "POST /api/contact (invalid email)",
+    "success": false,
+    "message": "Should have returned 400, got 502",
+    "timestamp": "2025-08-30T07:08:33.833971",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/search",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.883911",
+    "response_data": null
+  },
+  {
+    "test": "POST /api/newsletter",
+    "success": false,
+    "message": "Failed with status 502: ",
+    "timestamp": "2025-08-30T07:08:33.936339",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/content/pages/nonexistent.json",
+    "success": false,
+    "message": "Should have returned 404, got 502",
+    "timestamp": "2025-08-30T07:08:33.985052",
+    "response_data": null
+  },
+  {
+    "test": "GET /api/portfolio/nonexistent-item",
+    "success": false,
+    "message": "Should have returned 404, got 502",
+    "timestamp": "2025-08-30T07:08:34.031725",
+    "response_data": null
+  },
+  {
+    "test": "PUT /api/contact",
+    "success": false,
+    "message": "Should have returned 405, got 502",
+    "timestamp": "2025-08-30T07:08:34.082434",
+    "response_data": null
+  }
+]
