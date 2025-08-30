@@ -26,7 +26,7 @@ export default function ContactPage() {
   const [submitMessage, setSubmitMessage] = useState('')
 
   useEffect(() => {
-    fetch('/content/pages/contact.json')
+    fetch('/api/content/pages/contact.json')
       .then(res => res.json())
       .then(data => setContactData(data))
       .catch(err => console.error('Failed to load contact data:', err))

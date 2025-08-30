@@ -12,7 +12,7 @@ export default function AboutPage() {
   const [aboutData, setAboutData] = useState(null)
 
   useEffect(() => {
-    fetch('/content/pages/about.json')
+    fetch('/api/content/pages/about.json')
       .then(res => res.json())
       .then(data => setAboutData(data))
       .catch(err => console.error('Failed to load about data:', err))

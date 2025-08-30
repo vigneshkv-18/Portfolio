@@ -15,8 +15,8 @@ export default function HomePage() {
 
   useEffect(() => {
     Promise.all([
-      fetch('/content/pages/home.json').then(res => res.json()),
-      fetch('/content/seo.json').then(res => res.json())
+      fetch('/api/content/pages/home.json').then(res => res.json()),
+      fetch('/api/content/seo.json').then(res => res.json())
     ])
     .then(([home, seo]) => {
       setHomeData(home)

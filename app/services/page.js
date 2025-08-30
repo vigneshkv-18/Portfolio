@@ -19,7 +19,7 @@ export default function ServicesPage() {
   const [servicesData, setServicesData] = useState(null)
 
   useEffect(() => {
-    fetch('/content/pages/services.json')
+    fetch('/api/content/pages/services.json')
       .then(res => res.json())
       .then(data => setServicesData(data))
       .catch(err => console.error('Failed to load services data:', err))
