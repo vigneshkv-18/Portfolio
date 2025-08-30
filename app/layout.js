@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
 
   useEffect(() => {
     // Load site configuration
-    fetch('/content/site.json')
+    fetch('/api/content/site.json')
       .then(res => res.json())
       .then(data => setSiteData(data))
       .catch(err => console.error('Failed to load site data:', err))
