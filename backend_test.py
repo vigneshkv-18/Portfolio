@@ -10,8 +10,8 @@ import os
 from datetime import datetime
 import uuid
 
-# Get base URL from environment
-BASE_URL = os.getenv('NEXT_PUBLIC_BASE_URL', 'https://qabuilder.preview.emergentagent.com')
+# Get base URL from environment - using localhost for testing due to external routing issues
+BASE_URL = "http://localhost:3000"
 API_BASE = f"{BASE_URL}/api"
 
 class BackendTester:
