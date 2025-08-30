@@ -1,100 +1,470 @@
 [
   {
     "test": "GET /api/content/site.json",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.354327",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded site config with 6 keys",
+    "timestamp": "2025-08-30T07:09:52.350116",
+    "response_data": {
+      "siteName": "Vignesh KV \u2014 QA Engineer & Test Automation",
+      "brand": {
+        "owner": "K.V. Vignesh",
+        "tagline": "QA Engineer & Automation Specialist",
+        "phone": "+91 98439 91005",
+        "email": "vigneshkv18018@gmail.com",
+        "location": "Coimbatore, Tamil Nadu, India"
+      },
+      "navigation": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Services",
+          "href": "/services"
+        },
+        {
+          "label": "Portfolio",
+          "href": "/portfolio"
+        },
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ],
+      "social": [
+        {
+          "platform": "LinkedIn",
+          "url": "https://www.linkedin.com/in/vignesh-kv"
+        },
+        {
+          "platform": "GitHub",
+          "url": "https://github.com/vignesh-kv"
+        }
+      ],
+      "locale": "en-IN",
+      "copyright": "\u00a9 2025 Vignesh KV. All rights reserved."
+    }
   },
   {
     "test": "GET /api/content/pages/home.json",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.411723",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded home page content",
+    "timestamp": "2025-08-30T07:09:52.379967",
+    "response_data": {
+      "hero": {
+        "eyebrow": "QA for fast-moving teams",
+        "headline": "Ship with confidence. Test smarter.",
+        "subheadline": "I design pragmatic test strategies and durable automation that reduce regressions and speed up releases.",
+        "primaryCta": {
+          "label": "Get a free QA audit",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "View portfolio",
+          "href": "/portfolio"
+        },
+        "image": "https://images.unsplash.com/photo-1551033406-611cf9a28f67?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+      },
+      "trust": {
+        "badges": [
+          "4+ years in QA",
+          "US Tax domain experience",
+          "Robot Framework + Python",
+          "Playwright & JMeter",
+          "2\u00d7 Super Star Award"
+        ]
+      },
+      "problemSolution": [
+        {
+          "title": "Bugs slipping into production?",
+          "body": "I apply risk-based test design and lightweight automation on critical paths."
+        },
+        {
+          "title": "Flaky test suites slowing you down?",
+          "body": "I build locator-stable, CI-integrated packs with meaningful reports."
+        },
+        {
+          "title": "Seasonal traffic spikes?",
+          "body": "Performance baselines and thresholds keep you ahead of peak loads."
+        }
+      ],
+      "featuredWork": [
+        {
+          "slug": "us-tax-portal-stability",
+          "title": "US Tax Portal \u2014 Stability Across Peak Season"
+        },
+        {
+          "slug": "web-automation-robot-python",
+          "title": "Web Automation Suite \u2014 Robot Framework + Python"
+        }
+      ],
+      "ctaBanner": {
+        "heading": "Ready to reduce regressions?",
+        "body": "Book a 20-minute call for a quick QA gap assessment and a simple plan.",
+        "cta": {
+          "label": "Book now",
+          "href": "/contact"
+        }
+      }
+    }
   },
   {
     "test": "GET /api/content/pages/services.json",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.464713",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded services page content",
+    "timestamp": "2025-08-30T07:09:52.391969",
+    "response_data": {
+      "intro": {
+        "title": "QA Services for Web Applications",
+        "summary": "From strategy to execution: functional testing, automation, performance, and release quality.",
+        "image": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+      },
+      "services": [
+        {
+          "id": "manual-functional",
+          "title": "Manual & Functional Testing",
+          "bullets": [
+            "Requirements analysis & risk-based planning",
+            "Test case design (boundary, equivalence, exploratory)",
+            "Cross-browser & device coverage"
+          ],
+          "icon": "TestTube"
+        },
+        {
+          "id": "automation",
+          "title": "Test Automation (Web)",
+          "bullets": [
+            "Robot Framework + Python, Playwright",
+            "Stable locators, data-driven tests, self-healing strategies",
+            "CI integration (GitHub Actions, GitLab CI)"
+          ],
+          "icon": "Bot"
+        },
+        {
+          "id": "performance",
+          "title": "Performance Testing",
+          "bullets": [
+            "JMeter scenarios for critical flows",
+            "Baseline & regression thresholds",
+            "Reports with actionable bottleneck insights"
+          ],
+          "icon": "Gauge"
+        },
+        {
+          "id": "qa-process",
+          "title": "QA Process & Tooling",
+          "bullets": [
+            "Bug lifecycle management in JIRA",
+            "Test reporting dashboards",
+            "Release readiness & sign-off"
+          ],
+          "icon": "Settings"
+        }
+      ],
+      "cta": {
+        "label": "Request a proposal",
+        "href": "/contact"
+      }
+    }
   },
   {
     "test": "GET /api/content/pages/about.json",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.571838",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded about page content",
+    "timestamp": "2025-08-30T07:09:52.467080",
+    "response_data": {
+      "intro": {
+        "title": "About Vignesh KV \u2014 QA Engineer & Automation Specialist",
+        "summary": "QA engineer from Coimbatore with 4 years' experience in web testing and automation. US tax domain projects, Robot Framework + Python, Playwright, JMeter."
+      },
+      "content": {
+        "introText": "I'm **K.V. Vignesh**, a QA engineer based in **Coimbatore, Tamil Nadu**. Over the last four years I've helped product teams ship stable web applications through a mix of thoughtful manual testing and durable automation. I've contributed to high-stakes projects in the **US tax domain**, where compliance, accuracy, and uptime matter most. Tools I use every day include **Robot Framework, Python, Playwright, JMeter, and JIRA**. I've been recognised with **two \"Super Star Awards\"** for delivering quality under pressure.",
+        "skills": [
+          "Turning fuzzy requirements into risk-based, testable scenarios",
+          "Designing locator-stable automation that survives UI changes",
+          "Clear bug reports, fast feedback loops, and data-driven decisions",
+          "Building trust through transparent dashboards and release sign-offs"
+        ],
+        "background": [
+          "QA Engineer at **Span Technology Services** (Sept 2021\u2013Present) \u2014 Webpage testing in **US tax** projects; regression automation; JIRA bug lifecycle; peak-season stability work.",
+          "**M.Sc.** & **B.Sc.** in **Electronics & Communication Systems** \u2014 Sri Ramakrishna College of Arts & Science."
+        ],
+        "interests": "Gaming (performance and UX lens), gardening, reading tech trends."
+      },
+      "cta": {
+        "text": "Let's align QA to business goals\u2014not just pass/fail.",
+        "label": "Contact me",
+        "href": "/contact"
+      }
+    }
   },
   {
     "test": "GET /api/content/pages/contact.json",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.621512",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded contact page content",
+    "timestamp": "2025-08-30T07:09:52.479508",
+    "response_data": {
+      "heading": "Let's talk about your QA needs",
+      "subheading": "Tell me about your product, timelines, and challenges.",
+      "image": "https://images.unsplash.com/photo-1739285388427-d6f85d12a8fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzU2NTM3MDA1fDA&ixlib=rb-4.1.0&q=85",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "company",
+          "label": "Company",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "label": "Country/Time zone",
+          "type": "text"
+        },
+        {
+          "name": "message",
+          "label": "What can I help you test?",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "budget",
+          "label": "Budget Range (optional)",
+          "type": "select",
+          "options": [
+            "< $500",
+            "$500\u2013$2k",
+            "$2k\u2013$5k",
+            "$5k+"
+          ]
+        }
+      ],
+      "thankYou": {
+        "headline": "Thanks! I'll reply within 24 hours (business days).",
+        "body": "Meanwhile, see my portfolio and blog for case studies and practical tips."
+      }
+    }
   },
   {
     "test": "GET /api/portfolio",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.671943",
-    "response_data": null
+    "success": true,
+    "message": "Successfully loaded portfolio collection",
+    "timestamp": "2025-08-30T07:09:52.491087",
+    "response_data": {
+      "items": [
+        {
+          "slug": "us-tax-portal-stability",
+          "title": "US Tax Filing Portal \u2014 Zero Production Issues During Peak Season",
+          "summary": "Risk-based test design and targeted automation improved stability and reduced regressions.",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzU2NTM2OTk4fDA&ixlib=rb-4.1.0&q=85",
+          "role": "Webpage Tester / QA Engineer",
+          "industry": "FinTech \u00b7 Tax",
+          "timeline": "2021\u20132025"
+        },
+        {
+          "slug": "web-automation-robot-python",
+          "title": "Web Automation Suite \u2014 Robot Framework + Python",
+          "summary": "Comprehensive test automation framework with self-healing locators and CI integration.",
+          "image": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85",
+          "role": "Test Automation Engineer",
+          "industry": "Web Applications",
+          "timeline": "2022\u20132024"
+        }
+      ]
+    }
+  },
+  {
+    "test": "GET /api/portfolio/us-tax-portal-stability",
+    "success": true,
+    "message": "Successfully loaded portfolio item 'us-tax-portal-stability'",
+    "timestamp": "2025-08-30T07:09:52.502070",
+    "response_data": {
+      "slug": "us-tax-portal-stability",
+      "title": "US Tax Filing Portal \u2014 Zero Production Issues During Peak Season",
+      "summary": "Risk-based test design and targeted automation improved stability and reduced regressions.",
+      "role": "Webpage Tester / QA Engineer",
+      "industry": "FinTech \u00b7 Tax",
+      "timeline": "2021\u20132025",
+      "tools": [
+        "Robot Framework",
+        "Python",
+        "Playwright",
+        "JIRA",
+        "JMeter"
+      ],
+      "challenges": [
+        "Frequent regulatory updates; tight filing deadlines",
+        "Legacy UI with brittle selectors; cross-browser differences"
+      ],
+      "actions": [
+        "Designed regression suite prioritizing high-risk flows",
+        "Migrated brittle locators to resilient strategies; added waits & retries",
+        "Automated smoke checks on CI for each PR",
+        "Load-tested payment and filing endpoints pre-peak"
+      ],
+      "outcomes": [
+        "Zero Sev-1 production issues in peak season",
+        "Regression cycle time reduced by ~40%",
+        "Better stakeholder visibility with dashboard reports"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzU2NTM2OTk4fDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "seo": {
+        "title": "US Tax Filing Portal QA Case Study | Stability at Scale",
+        "description": "How targeted automation and risk-based testing kept a US tax portal stable through peak season."
+      }
+    }
+  },
+  {
+    "test": "GET /api/portfolio/web-automation-robot-python",
+    "success": true,
+    "message": "Successfully loaded portfolio item 'web-automation-robot-python'",
+    "timestamp": "2025-08-30T07:09:52.575713",
+    "response_data": {
+      "slug": "web-automation-robot-python",
+      "title": "Web Automation Suite \u2014 Robot Framework + Python",
+      "summary": "Comprehensive test automation framework with self-healing locators and CI integration.",
+      "role": "Test Automation Engineer",
+      "industry": "Web Applications",
+      "timeline": "2022\u20132024",
+      "tools": [
+        "Robot Framework",
+        "Python",
+        "Selenium",
+        "GitHub Actions",
+        "Docker"
+      ],
+      "challenges": [
+        "Maintaining test stability across multiple environments",
+        "Reducing false positives in CI pipeline",
+        "Creating reusable test components"
+      ],
+      "actions": [
+        "Built modular test framework with page object patterns",
+        "Implemented smart wait strategies and element healing",
+        "Created comprehensive test data management system",
+        "Set up parallel execution with detailed reporting"
+      ],
+      "outcomes": [
+        "95% test stability achieved across environments",
+        "Test execution time reduced by 60%",
+        "Framework adopted by 3 additional product teams"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxhdXRvbWF0aW9uJTIwY29kZXxlbnwwfHx8fDE3NTY1MzY5OTF8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "seo": {
+        "title": "Robot Framework Test Automation Case Study | Python & CI/CD",
+        "description": "Building scalable test automation with Robot Framework, Python, and continuous integration."
+      }
+    }
   },
   {
     "test": "POST /api/contact (valid data)",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.719221",
-    "response_data": null
+    "success": true,
+    "message": "Contact form submitted successfully: Thank you for your message! I'll get back to you within 24 hours.",
+    "timestamp": "2025-08-30T07:09:52.694435",
+    "response_data": {
+      "ok": true,
+      "message": "Thank you for your message! I'll get back to you within 24 hours.",
+      "id": "68b2a3c012e6708f5ebda845"
+    }
   },
   {
     "test": "POST /api/contact (missing fields)",
-    "success": false,
-    "message": "Should have returned 400, got 502",
-    "timestamp": "2025-08-30T07:08:33.785588",
-    "response_data": null
+    "success": true,
+    "message": "Correctly rejected invalid data: Name, email, and message are required",
+    "timestamp": "2025-08-30T07:09:52.771032",
+    "response_data": {
+      "ok": false,
+      "error": "Name, email, and message are required"
+    }
   },
   {
     "test": "POST /api/contact (invalid email)",
-    "success": false,
-    "message": "Should have returned 400, got 502",
-    "timestamp": "2025-08-30T07:08:33.833971",
-    "response_data": null
+    "success": true,
+    "message": "Correctly rejected invalid email: Please provide a valid email address",
+    "timestamp": "2025-08-30T07:09:52.784306",
+    "response_data": {
+      "ok": false,
+      "error": "Please provide a valid email address"
+    }
   },
   {
     "test": "GET /api/search",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.883911",
-    "response_data": null
+    "success": true,
+    "message": "Search returned 3 results",
+    "timestamp": "2025-08-30T07:09:52.799867",
+    "response_data": {
+      "results": [
+        {
+          "type": "portfolio",
+          "title": "US Tax Filing Portal \u2014 Zero Production Issues During Peak Season",
+          "href": "/portfolio/us-tax-portal-stability",
+          "snippet": "Risk-based test design and targeted automation improved stability and reduced regressions."
+        },
+        {
+          "type": "portfolio",
+          "title": "Web Automation Suite \u2014 Robot Framework + Python",
+          "href": "/portfolio/web-automation-robot-python",
+          "snippet": "Comprehensive test automation framework with self-healing locators and CI integration."
+        },
+        {
+          "type": "service",
+          "title": "Test Automation (Web)",
+          "href": "/services",
+          "snippet": "Robot Framework + Python, Playwright, Stable locators, data-driven tests, self-healing strategies, CI integration (GitHub Actions, GitLab CI)"
+        }
+      ]
+    }
   },
   {
     "test": "POST /api/newsletter",
-    "success": false,
-    "message": "Failed with status 502: ",
-    "timestamp": "2025-08-30T07:08:33.936339",
-    "response_data": null
+    "success": true,
+    "message": "Newsletter subscription successful: Successfully subscribed to newsletter!",
+    "timestamp": "2025-08-30T07:09:52.889642",
+    "response_data": {
+      "ok": true,
+      "message": "Successfully subscribed to newsletter!"
+    }
   },
   {
     "test": "GET /api/content/pages/nonexistent.json",
-    "success": false,
-    "message": "Should have returned 404, got 502",
-    "timestamp": "2025-08-30T07:08:33.985052",
+    "success": true,
+    "message": "Correctly returned 404 for non-existent content",
+    "timestamp": "2025-08-30T07:09:52.904570",
     "response_data": null
   },
   {
     "test": "GET /api/portfolio/nonexistent-item",
-    "success": false,
-    "message": "Should have returned 404, got 502",
-    "timestamp": "2025-08-30T07:08:34.031725",
+    "success": true,
+    "message": "Correctly returned 404 for non-existent portfolio item",
+    "timestamp": "2025-08-30T07:09:52.916795",
     "response_data": null
   },
   {
     "test": "PUT /api/contact",
-    "success": false,
-    "message": "Should have returned 405, got 502",
-    "timestamp": "2025-08-30T07:08:34.082434",
+    "success": true,
+    "message": "Correctly returned 405 for unsupported method",
+    "timestamp": "2025-08-30T07:09:52.979161",
     "response_data": null
   }
 ]
